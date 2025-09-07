@@ -1,0 +1,189 @@
+/* =============
+ table of contents
+===============
+ 
+1. global styles
+2. header
+3. components
+    3.1 buttons
+    3.2 navbar
+4. other 
+ 
+*/
+ 
+ 
+ 
+ 
+/* ===============
+   1. global style
+================ */
+
+*{
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  list-style: none;
+  color: white;
+}
+html {box-sizing: border-box;
+color: white;
+
+} 
+*, *:before, *:after {box-sizing: inherit;}
+body{
+  background-color: aliceblue;
+}  
+
+/* ===============
+   2. header
+================ */
+
+header{
+background-color: #2f2f2f;
+display: flex;
+justify-content: space-around;
+}
+
+h1{
+  padding: 20px;
+  font-size: 25px;
+}
+
+/* ===============
+   3.ul class= main
+================ */
+
+.main-ul{
+  display: flex;
+}
+
+.main-li{
+padding: 25px 15px;
+font-size: 19px;
+position: relative;
+}
+
+.main-link{
+  padding: 7px 15px;
+}
+
+.main-link:hover{
+  color:cyan;
+  box-shadow:0 0 2px cyan;
+}
+
+/* ===============
+   4.html class:sup-ul
+================ */
+
+
+.sup-ul{
+  background-color: #2f2f2f;
+  width: 120px;
+  border-top:1px solid cyan;
+  padding:5px;
+  position: absolute;
+  left: 0;
+  top:63px;
+  text-align: center;
+  font-size: 17px;
+  display: none;
+}
+ 
+
+.main-li:hover .sup-ul{
+  display: block;
+}
+
+
+.sup-list{
+  position: relative;
+  padding: 5px;
+  border-bottom: 1px solid black;
+}
+.fs a{
+  font-size: 15px;
+}
+
+.sup-link:hover{
+  color: aqua;
+  font-weight: bold;
+}
+
+/* javascript */
+.js{
+  font-size: 14px;
+}
+
+/* sup-sup */
+
+.sup-sup-ul{
+  background-color: #2f2f2f;
+  width: 120px;
+  border-top:1px solid cyan;
+  padding:5px 5px;
+  text-align: center;
+  font-size: 17px;
+  position: absolute;
+   top: 8px;
+   left: 110px;
+   display: none;
+}
+.sup-list:hover .sup-sup-ul{
+  display: block;
+}
+main{
+  color: #1f1f1f;
+  font-weight: bolder;
+  font-size: 30px;
+  height: calc(100vh - 107px);
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+
+
+footer{
+  background-color: #2f2f2f;
+  text-align: center;
+  height: 5vh;
+  font-size: 25px;
+
+}
+
+.show-mobile{
+  display: none;
+}
+.card{
+  background-color: white;
+  height: 150px;
+  border: 2px solid red;
+  width: 50%;
+  
+}
+.container{
+  background-color: antiquewhite;
+  border: 3px solid ;
+  border-radius: 30px;
+  height: 300px;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  width: 50vw;
+  margin-left: auto;
+  margin-right: auto;
+}
+button{
+  all:unset;
+  color: blue;
+  background-color: rgb(90, 144, 232);
+  border-radius: 5px;
+  font-size: 30px;
+  /* position: absolute;
+  bottom: 0;
+  left: 300px; */
+}
+button:hover{
+  background-color: thistle;
+}

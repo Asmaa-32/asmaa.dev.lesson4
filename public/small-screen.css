@@ -1,0 +1,98 @@
+.show-mobile{
+    display: block;
+}
+.hide-mobile{
+    display: none;
+}
+/* burger icon */
+input{
+    display: none;
+}
+label{
+    display: block;
+}
+.hamburger{
+    position: absolute;
+    top: 20px;
+    right: 0;
+    transform: scaleX(1.4);
+    font-size: 25px;
+}
+.all{
+    display: none;
+}
+#burger:checked+.all{
+    display: block;
+}
+/* html */
+.lhtml,.lcss,.ljs{
+    padding: 20px;
+    font-size: 25px;
+    letter-spacing: 1px;
+    border-top: 1px solid black;
+
+}
+.lhtml:hover{
+    color: cyan;
+    letter-spacing: 2px;
+
+}
+.sup-div{
+    display: none;
+}
+
+#html:checked+.sup-div{
+    display: block;
+}
+/* css */
+.lcss:hover{
+    color: cyan;
+    letter-spacing: 2px;
+
+} 
+
+#css:checked+.sup-div{
+    display: block;
+}
+#mini:checked+.sup-sup-div{
+    display: block;
+}
+
+.sup-sup-div{
+    padding: 10px 0 0 80px;
+}
+.sup-sup-list,.sup-list{
+    border-bottom: 1px solid #2f2f2f;
+    padding-left: 10px;
+}
+.fa-solid{
+    position: absolute;
+    right: 10vw;
+}
+.lmini:hover{
+    color: cyan;
+}
+label:hover i{
+    color: cyan;
+}
+.lmini{
+    padding: 10px;
+}
+
+
+/* javascript */
+.ljs:hover{
+    color: cyan;
+    letter-spacing: 2px;
+}
+
+.soon{
+    font-size: 20px;
+}
+
+#js:checked+.sup-div{
+    display: block;
+}
+.sup-sup-div{display: none;}
+
+

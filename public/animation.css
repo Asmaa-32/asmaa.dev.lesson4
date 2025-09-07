@@ -1,0 +1,47 @@
+header {
+    animation: header 2s 1;
+}
+@keyframes header {
+    0% {
+        transform: translateY(-100px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+h1 {
+    animation: hh 5s 1;
+}
+@keyframes hh {
+    0% {
+        transform: translateX(-100px);
+    }
+    50% {
+        transform: translateX(100px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+.all{
+    animation: hh 2s 1;
+
+}
+.sup-div{
+    animation: hh 2s 1;
+}
+.sup-sup-div{
+    animation: hh 2s 1;
+
+}
+code{
+    animation: heart 2s infinite linear;
+}
+@keyframes heart{
+    0%, 100%{
+        opacity: 1;
+    }
+    50%{
+        opacity: 0;
+    }
+}
